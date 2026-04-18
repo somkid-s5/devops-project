@@ -45,7 +45,7 @@ sudo adduser deploy
 # 2. มอบสิทธิ์ Sudo
 sudo usermod -aG sudo deploy
 ```
-![[Pasted image 20260418211237.png]]
+![Create User](screenshots/Pasted%20image%2020260418211237.png)
 
 ### Step 2: SSH Key Setup (Manual Method)
 ทำการสร้างกุญแจที่เครื่องคอมพิวเตอร์ของคุณ (Local) และส่งไปยัง Server
@@ -58,7 +58,7 @@ ssh-keygen -t ed25519 -f ~/.ssh/id_deploy
 # 2. คัดลอกเนื้อหาใน Public Key
 cat ~/.ssh/id_deploy.pub
 ```
-![[Pasted image 20260418211128.png]]
+![SSH Keygen](screenshots/Pasted%20image%2020260418211128.png)
 
 **ที่เครื่อง Server (สลับไปที่ User ใหม่):**
 ```bash
@@ -73,7 +73,7 @@ nano ~/.ssh/authorized_keys # นำเนื้อหาที่ Copy มา�
 chmod 600 ~/.ssh/authorized_keys
 exit
 ```
-![[Pasted image 20260418211606.png]]
+![Authorized Keys](screenshots/Pasted%20image%2020260418211606.png)
 
 ### Step 3: SSH Hardening (Configuration)
 แก้ไขไฟล์คอนฟิกหลักเพื่อปิดช่องโหว่
@@ -123,4 +123,4 @@ sudo fail2ban-client status sshd
     ```
 3.  **วิธีใช้งาน:** จากนี้คุณเพียงพิมพ์ `ssh lab-01` ก็สามารถเข้าเครื่องได้ทันที
 
-![[Pasted image 20260418220527.png]]
+![SSH Alias](screenshots/Pasted%20image%2020260418220527.png)

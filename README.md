@@ -4,6 +4,8 @@
 
 **Hands-on Linux administration and deployment practice**
 
+![DevOps Lab capability overview](assets/readme/cover.svg)
+
 ![Linux](https://img.shields.io/badge/Linux-Administration-fcc624?logo=linux)
 ![Nginx](https://img.shields.io/badge/Nginx-Web_server-009639?logo=nginx)
 ![Bash](https://img.shields.io/badge/Bash-Automation-4eaa25?logo=gnubash)

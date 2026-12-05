@@ -14,7 +14,7 @@
 
 ## Overview
 
-A collection of completed [roadmap.sh](https://roadmap.sh/devops/projects) practice projects focused on remote Linux administration and automated web deployment.
+Two documented [roadmap.sh](https://roadmap.sh/devops/projects) exercises covering SSH remote access and repeatable Nginx static-site deployment. The current repository enforces LF line endings for shell scripts and records the Lab 01 completion criteria.
 
 ## Lab catalog
 
@@ -37,6 +37,10 @@ Linux, SSH, Bash, Nginx, systemd, HTML and CSS.
 ## Getting started
 
 Open the relevant lab directory and follow its setup and verification instructions in an isolated test environment. Shell scripts use LF line endings.
+
+## Verification
+
+Use the individual lab checklists and captured evidence to review the historical outcomes. Reproduce the checks in a fresh sandbox before relying on the scripts; completion of the two exercises is not a claim of a live service or production deployment.
 
 ## Author
 
